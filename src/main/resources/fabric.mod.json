@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "so1234scanner",
+  "version": "${version}",
+  "name": "SO1234 SHULKER SCANNER",
+  "description": "Pasywny skaner shulker boxow na dachu Netheru (6 modulow).",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.so1234.scanner.ScannerMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
